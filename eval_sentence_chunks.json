@@ -1,0 +1,106 @@
+[
+  {
+    "question": "What is a fact table?",
+    "expected": "star_schema.md",
+    "top1": "star_schema.md",
+    "top1_ok": true,
+    "in_top3": true,
+    "answer": "Based on the context, a fact table is a central table in a star schema that is surrounded by dimension tables, connects to each dimension table through foreign keys, and stores measurable values (measures) such as sales amount and quantity."
+  },
+  {
+    "question": "What does a Left Join return?",
+    "expected": "sql_joins.md",
+    "top1": "sql_joins.md",
+    "top1_ok": true,
+    "in_top3": true,
+    "answer": "Based on the provided notes, a LEFT JOIN returns all rows from the left table, with NULL on the right side when there is no match."
+  },
+  {
+    "question": "What is the ref() function in dbt?",
+    "expected": "dbt_basics.md",
+    "top1": "dbt_basics.md",
+    "top1_ok": true,
+    "in_top3": true,
+    "answer": "Based on the context, the ref() function lets one model reference another, and dbt works out the build order automatically."
+  },
+  {
+    "question": "Who won the FIFA World Cup in 2018?",
+    "expected": null,
+    "top1": "sql_window_functions.md",
+    "top1_ok": null,
+    "in_top3": null,
+    "answer": "I don't Know based on the notes."
+  },
+  {
+    "question": "How I can keep all the rows from the right table?",
+    "expected": "sql_joins.md",
+    "top1": "sql_joins.md",
+    "top1_ok": true,
+    "in_top3": true,
+    "answer": "Based on the notes, you can use a RIGHT JOIN, which returns all rows from the right table (with NULL on the left side when there is no match)."
+  },
+  {
+    "question": "What is Snowflake Schema?",
+    "expected": null,
+    "top1": "star_schema.md",
+    "top1_ok": null,
+    "in_top3": null,
+    "answer": "I don't know based on the notes."
+  },
+  {
+    "question": "How can we connect source with current dbt model?",
+    "expected": null,
+    "top1": "dbt_basics.md",
+    "top1_ok": null,
+    "in_top3": null,
+    "answer": "I don't know based on the notes."
+  },
+  {
+    "question": "What to do to retain only Matching records from both the tables?",
+    "expected": "sql_joins.md",
+    "top1": "sql_joins.md",
+    "top1_ok": true,
+    "in_top3": true,
+    "answer": "An INNER JOIN returns only the rows that have a match in both tables."
+  },
+  {
+    "question": "How joins work?",
+    "expected": "sql_joins.md",
+    "top1": "sql_joins.md",
+    "top1_ok": true,
+    "in_top3": true,
+    "answer": "Based on the context, joins usually connect a primary key in one table to a foreign key in another. Additionally, different types of joins work as follows:\n\n* **INNER JOIN:** Returns only the rows that have a match in both tables.\n* **LEFT JOIN:** Returns all rows from the left table, with NULL on the right side when there is no match.\n* **RIGHT JOIN:** Returns all rows from the right table, with NULL on the left side when there is no match.\n* **FULL OUTER JOIN:** Returns all rows from both tables."
+  },
+  {
+    "question": "What is the purpose of using dbt checks?",
+    "expected": "dbt_basics.md",
+    "top1": "dbt_basics.md",
+    "top1_ok": true,
+    "in_top3": true,
+    "answer": "Based on the context, dbt tests (checks) are used to check data quality, for example unique and not_null."
+  },
+  {
+    "question": "What is the difference between ETL and ELT?",
+    "expected": "etl_vs_elt.md",
+    "top1": "etl_vs_elt.md",
+    "top1_ok": true,
+    "in_top3": true,
+    "answer": "Based on the context, the difference between ETL and ELT is the order in which data is transformed and loaded:\n\n* **ETL (Extract, Transform, Load):** Data is extracted from the source, transformed in a separate processing engine, and only then loaded into the warehouse. (It is useful when data must be cleaned or masked before landing in the warehouse.)\n* **ELT (Extract, Load, Transform):** Raw data is loaded into the warehouse first, and the transformation happens inside the warehouse using its own compute."
+  },
+  {
+    "question": "How does SCD Type 2 keep history?",
+    "expected": "slowly_changing_dimensions.md",
+    "top1": "slowly_changing_dimensions.md",
+    "top1_ok": true,
+    "in_top3": true,
+    "answer": "Based on the context, SCD Type 2 keeps history by adding a new row for the new version of the record. It usually also includes start and end dates and a current-record flag."
+  },
+  {
+    "question": "What is  a surrogate key?",
+    "expected": null,
+    "top1": "slowly_changing_dimensions.md",
+    "top1_ok": null,
+    "in_top3": null,
+    "answer": "I don't know based on the notes."
+  }
+]
