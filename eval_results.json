@@ -1,0 +1,170 @@
+[
+  {
+    "question": "What is a fact table?",
+    "expected": "star_schema.md",
+    "top1": "star_schema.md",
+    "top1_ok": true,
+    "in_top3": true,
+    "answer": "Based on the provided context, a fact table is a central table in a star schema (surrounded by dimension tables) that stores measurable values, such as sales amount and quantity, and connects to each dimension table through foreign keys."
+  },
+  {
+    "question": "What does a Left Join return?",
+    "expected": "sql_joins.md",
+    "top1": "sql_joins.md",
+    "top1_ok": true,
+    "in_top3": true,
+    "answer": "Based on the context, a LEFT JOIN returns all rows from the left table, with NULL on the right side when there is no match."
+  },
+  {
+    "question": "What is the ref() function in dbt?",
+    "expected": "dbt_basics.md",
+    "top1": "dbt_basics.md",
+    "top1_ok": true,
+    "in_top3": true,
+    "answer": "Based on the context, the ref() function lets one model reference another."
+  },
+  {
+    "question": "Who won the FIFA World Cup in 2018?",
+    "expected": null,
+    "top1": "sql_window_functions.md",
+    "top1_ok": null,
+    "in_top3": null,
+    "answer": "I don't know based on the notes."
+  },
+  {
+    "question": "How I can keep all the rows from the right table?",
+    "expected": "sql_joins.md",
+    "top1": "sql_joins.md",
+    "top1_ok": true,
+    "in_top3": true,
+    "answer": "Based on the provided notes, you can use a RIGHT JOIN, which returns all rows from the right table (with NULL on the left side when there is no match)."
+  },
+  {
+    "question": "What is Snowflake Schema?",
+    "expected": null,
+    "top1": "star_schema.md",
+    "top1_ok": null,
+    "in_top3": null,
+    "answer": "I don't know based on the notes."
+  },
+  {
+    "question": "How can we connect source with current dbt model?",
+    "expected": null,
+    "top1": "dbt_basics.md",
+    "top1_ok": null,
+    "in_top3": null,
+    "answer": "I don't know based on the notes."
+  },
+  {
+    "question": "What to do to retain only Matching records from both the tables?",
+    "expected": "sql_joins.md",
+    "top1": "sql_joins.md",
+    "top1_ok": true,
+    "in_top3": true,
+    "answer": "Based on the context, to return only the rows that have a match in both tables, you use an **INNER JOIN**."
+  },
+  {
+    "question": "How joins work?",
+    "expected": "sql_joins.md",
+    "top1": "sql_joins.md",
+    "top1_ok": true,
+    "in_top3": true,
+    "answer": "Based on the provided context, joins usually connect a primary key in one table to a foreign key in another. Specifically:\n* An **INNER JOIN** returns only the rows that have a match in both tables.\n* A **LEFT JOIN** returns all rows from the left table, with NULL on the right side when there is no match.\n* A **RIGHT JOIN** returns all rows from the right table, with NULL on the left side when there is no match.\n* A **FULL OUTER JOIN** returns all rows from both tables."
+  },
+  {
+    "question": "What is the purpose of using dbt checks?",
+    "expected": "dbt_basics.md",
+    "top1": "dbt_basics.md",
+    "top1_ok": true,
+    "in_top3": true,
+    "answer": "Based on the context, dbt tests (checks) are used to check data quality, such as unique and not_null."
+  },
+  {
+    "question": "What is the difference between ETL and ELT?",
+    "expected": "etl_vs_elt.md",
+    "top1": "etl_vs_elt.md",
+    "top1_ok": true,
+    "in_top3": true,
+    "answer": "Based on the provided context, the difference between ETL and ELT is:\n\n* **ETL (Extract, Transform, Load):** Data is extracted from the source, transformed in a separate processing engine, and only then loaded into the warehouse.\n* **ELT (Extract, Load, Transform):** Raw data is loaded into the warehouse first, and the transformation happens inside the warehouse using its own compute."
+  },
+  {
+    "question": "How does SCD Type 2 keep history?",
+    "expected": "slowly_changing_dimensions.md",
+    "top1": "slowly_changing_dimensions.md",
+    "top1_ok": true,
+    "in_top3": true,
+    "answer": "Based on the context, SCD Type 2 keeps history by adding a new row for the new version of the record. It usually also includes start and end dates and a current-record flag."
+  },
+  {
+    "question": "What is  a surrogate key?",
+    "expected": null,
+    "top1": "slowly_changing_dimensions.md",
+    "top1_ok": null,
+    "in_top3": null,
+    "answer": "I don't know based on the notes."
+  },
+  {
+    "question": "where can i keep raw files of any format cheaply?",
+    "expected": "data_warehouse_vs_data_lake.md",
+    "top1": "data_warehouse_vs_data_lake.md",
+    "top1_ok": true,
+    "in_top3": true,
+    "answer": "Based on the provided context, you can keep raw data in any format cheaply in a **data lake**, which commonly uses cloud object storage like AWS S3."
+  },
+  {
+    "question": "How can I see the previous row's value inside a query?",
+    "expected": "sql_window_functions.md",
+    "top1": "sql_window_functions.md",
+    "top1_ok": true,
+    "in_top3": true,
+    "answer": "Based on the context, you can use LAG to let a row read a value from the previous row."
+  },
+  {
+    "question": "How do I report on what a customer's city looked like last year?",
+    "expected": "slowly_changing_dimensions.md",
+    "top1": "data_warehouse_vs_data_lake.md",
+    "top1_ok": false,
+    "in_top3": true,
+    "answer": "Based on the provided context, you would use Type 2 slowly changing dimensions, because it is the most common choice when the business needs to report on how things looked in the past, and it preserves full history using start and end dates and a current-record flag (while dimension tables describe context such as customers)."
+  },
+  {
+    "question": "why do analytics system prefer denormalized tables?",
+    "expected": "normalization_vs_denormalization.md",
+    "top1": "normalization_vs_denormalization.md",
+    "top1_ok": true,
+    "in_top3": true,
+    "answer": "Based on the provided notes, analytical systems prefer denormalized designs because read speed matters more than avoiding repetition, and queries need fewer joins and run faster."
+  },
+  {
+    "question": "what is the difference between OLTP and OLAP?",
+    "expected": "olap_vs_oltp.md",
+    "top1": "olap_vs_oltp.md",
+    "top1_ok": true,
+    "in_top3": true,
+    "answer": "Based on the provided context, the differences between OLTP and OLAP are:\n\n* **Purpose:** OLTP (Online Transaction Processing) runs day-to-day business operations (such as placing an order or updating a customer address), whereas OLAP (Online Analytical Processing) is built for analysis and running complex queries that aggregate large amounts of historical data.\n* **Workload:** OLTP handles many small and fast reads and writes. OLAP has fewer, but heavier reads.\n* **Data Structure:** OLTP tables are usually normalized (splitting data into related tables to reduce redundancy and keep data consistent). OLAP data is often stored in denormalized designs (such as a star schema).\n* **Typical Examples:** A typical OLTP system is an application database behind a website, while a typical OLAP system is a data warehouse."
+  },
+  {
+    "question": "which approach keeps raw data so transformation can be re-run later?",
+    "expected": "etl_vs_elt.md",
+    "top1": "etl_vs_elt.md",
+    "top1_ok": true,
+    "in_top3": true,
+    "answer": "Based on the context, **ELT** keeps the raw data available, so transformations can be changed and re-run later."
+  },
+  {
+    "question": "What is SCD Type 4?",
+    "expected": null,
+    "top1": "slowly_changing_dimensions.md",
+    "top1_ok": null,
+    "in_top3": null,
+    "answer": "I don't know based on the notes."
+  },
+  {
+    "question": "what is difference between RANK and DENSE_RANK?",
+    "expected": null,
+    "top1": "slowly_changing_dimensions.md",
+    "top1_ok": null,
+    "in_top3": null,
+    "answer": "I don't know based on the notes."
+  }
+]

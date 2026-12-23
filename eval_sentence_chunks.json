@@ -5,7 +5,7 @@
     "top1": "star_schema.md",
     "top1_ok": true,
     "in_top3": true,
-    "answer": "Based on the context, a fact table is a central table in a star schema that is surrounded by dimension tables, connects to each dimension table through foreign keys, and stores measurable values (measures) such as sales amount and quantity."
+    "answer": "Based on the provided context, a fact table is a central table in a star schema (surrounded by dimension tables) that stores measurable values, such as sales amount and quantity, and connects to each dimension table through foreign keys."
   },
   {
     "question": "What does a Left Join return?",
@@ -13,7 +13,7 @@
     "top1": "sql_joins.md",
     "top1_ok": true,
     "in_top3": true,
-    "answer": "Based on the provided notes, a LEFT JOIN returns all rows from the left table, with NULL on the right side when there is no match."
+    "answer": "Based on the context, a LEFT JOIN returns all rows from the left table, with NULL on the right side when there is no match."
   },
   {
     "question": "What is the ref() function in dbt?",
@@ -21,7 +21,7 @@
     "top1": "dbt_basics.md",
     "top1_ok": true,
     "in_top3": true,
-    "answer": "Based on the context, the ref() function lets one model reference another, and dbt works out the build order automatically."
+    "answer": "Based on the context, the ref() function lets one model reference another."
   },
   {
     "question": "Who won the FIFA World Cup in 2018?",
@@ -29,7 +29,7 @@
     "top1": "sql_window_functions.md",
     "top1_ok": null,
     "in_top3": null,
-    "answer": "I don't Know based on the notes."
+    "answer": "I don't know based on the notes."
   },
   {
     "question": "How I can keep all the rows from the right table?",
@@ -37,7 +37,7 @@
     "top1": "sql_joins.md",
     "top1_ok": true,
     "in_top3": true,
-    "answer": "Based on the notes, you can use a RIGHT JOIN, which returns all rows from the right table (with NULL on the left side when there is no match)."
+    "answer": "Based on the provided notes, you can use a RIGHT JOIN, which returns all rows from the right table (with NULL on the left side when there is no match)."
   },
   {
     "question": "What is Snowflake Schema?",
@@ -61,7 +61,7 @@
     "top1": "sql_joins.md",
     "top1_ok": true,
     "in_top3": true,
-    "answer": "An INNER JOIN returns only the rows that have a match in both tables."
+    "answer": "Based on the context, to return only the rows that have a match in both tables, you use an **INNER JOIN**."
   },
   {
     "question": "How joins work?",
@@ -69,7 +69,7 @@
     "top1": "sql_joins.md",
     "top1_ok": true,
     "in_top3": true,
-    "answer": "Based on the context, joins usually connect a primary key in one table to a foreign key in another. Additionally, different types of joins work as follows:\n\n* **INNER JOIN:** Returns only the rows that have a match in both tables.\n* **LEFT JOIN:** Returns all rows from the left table, with NULL on the right side when there is no match.\n* **RIGHT JOIN:** Returns all rows from the right table, with NULL on the left side when there is no match.\n* **FULL OUTER JOIN:** Returns all rows from both tables."
+    "answer": "Based on the provided context, joins usually connect a primary key in one table to a foreign key in another. Specifically:\n* An **INNER JOIN** returns only the rows that have a match in both tables.\n* A **LEFT JOIN** returns all rows from the left table, with NULL on the right side when there is no match.\n* A **RIGHT JOIN** returns all rows from the right table, with NULL on the left side when there is no match.\n* A **FULL OUTER JOIN** returns all rows from both tables."
   },
   {
     "question": "What is the purpose of using dbt checks?",
@@ -77,7 +77,7 @@
     "top1": "dbt_basics.md",
     "top1_ok": true,
     "in_top3": true,
-    "answer": "Based on the context, dbt tests (checks) are used to check data quality, for example unique and not_null."
+    "answer": "Based on the context, dbt tests (checks) are used to check data quality, such as unique and not_null."
   },
   {
     "question": "What is the difference between ETL and ELT?",
@@ -85,7 +85,7 @@
     "top1": "etl_vs_elt.md",
     "top1_ok": true,
     "in_top3": true,
-    "answer": "Based on the context, the difference between ETL and ELT is the order in which data is transformed and loaded:\n\n* **ETL (Extract, Transform, Load):** Data is extracted from the source, transformed in a separate processing engine, and only then loaded into the warehouse. (It is useful when data must be cleaned or masked before landing in the warehouse.)\n* **ELT (Extract, Load, Transform):** Raw data is loaded into the warehouse first, and the transformation happens inside the warehouse using its own compute."
+    "answer": "Based on the provided context, the difference between ETL and ELT is:\n\n* **ETL (Extract, Transform, Load):** Data is extracted from the source, transformed in a separate processing engine, and only then loaded into the warehouse.\n* **ELT (Extract, Load, Transform):** Raw data is loaded into the warehouse first, and the transformation happens inside the warehouse using its own compute."
   },
   {
     "question": "How does SCD Type 2 keep history?",
